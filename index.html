@@ -59,7 +59,7 @@
      <main>
 
         <!--========= SECCIÓN DEL HERO ============-->
-    <section class="intro" aria-labelledby="intro-title">
+    <section class="intro" aria-labelledby="intro-title" id="inicio">
       <p class="intro-eyebrow">BIENVENIDO A MAQUILLAJE LA CHULA</p>
       <h1 class="intro-title" id="intro-title">BELLEZA<br><span>AUTÉNTICA</span></h1>
       <p class="intro-description">Maquillaje con color, actitud y magia para resaltar tu belleza.</p>
@@ -71,7 +71,7 @@
 
 
       <!-- VIDEO -->
-      <article class="media-card media-cardvideo" data-video-card>
+      <article class="media-card media-card-video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
           class="media-card media-card-video"
@@ -201,6 +201,43 @@
           </article>
 
 
+           <!--PRODUCTO 4- TARJETA -->
+          <article class="product-card reveal">
+            <img src="img/producto3.jpeg" alt="Tonos de la belleza">
+            <div class="product-body">
+              <span class="tag">Novedad</span>
+              <h3>Blush</h3>
+              <p class="price">$550 MXN</p>
+              <p class="description">Tonalidades de blush liquido</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Blush')">Ver producto</button>
+            </div>
+          </article>
+
+          <!--PRODUCTO 5- TARJETA -->
+          <article class="product-card reveal">
+            <img src="img/producto2.jpeg" alt="Tonos de la belleza">
+            <div class="product-body">
+              <span class="tag">Novedad Ilimitada</span>
+              <h3>Blush</h3>
+              <p class="price">$1500 MXN</p>
+              <p class="description">Bolsa de maquillaje y maquillaje exclusivo dentro</p>
+              <button type="button" class="btn card" onclick="openModal('modal-cosmetiquera')">Ver producto</button>
+            </div>
+          </article>
+
+          <!--PRODUCTO 6- TARJETA -->
+          <article class="product-card reveal">
+            <img src="img/producto5.jpeg" alt="Tonos de la belleza">
+            <div class="product-body">
+              <span class="tag">Gloss</span>
+              <h3>Blush</h3>
+              <p class="price">$760 MXN</p>
+              <p class="description">Diferentes tonos y estilos de Gloss</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Gloss')">Ver producto</button>
+            </div>
+          </article>
+
+
 
 
         </div>
@@ -212,7 +249,7 @@
         <section id="diferenciador" class="unicos">
       <div class="container">
         <div class="section-heading reveal">
-          <h2>¿Por qué nosotros?</h2>
+          <h2 id="about">¿Por qué nosotros?</h2>
         </div>
 
 
@@ -358,6 +395,8 @@
         <img src="img/producto4.jpeg" alt="Caja de regalo rosa con chocolates y listón.">
         <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Estrella')"><i data-lucide="x"></i></button>
       </div>
+
+
       <div class="modal-body">
         <h2 id="modal-Estrella-title">Caja de productos</h2>
         <p class="price">$400 MXN</p>
@@ -372,7 +411,7 @@
       </div>
     </div>
   </div>
-
+<!---MODAL SERVICIO 2-->
 <div id="modal-BrilloÚnico" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-BrilloÚnico-title">
     <div class="modal-panel">
       <div class="modal-image">
@@ -393,6 +432,8 @@
       </div>
     </div>
   </div>
+
+  <!--MODAL SERVICIO 3-->
 
   <div id="modal-Ilimitado" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Ilimitado-title">
     <div class="modal-panel">
@@ -415,6 +456,74 @@
     </div>
   </div>
 
+  <!--MODAL SERVICIO 4-->
+
+<div id="modal-Blush" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Blush-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/producto3.jpeg" alt="Paquete de diferentes productos.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Blush')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Ilimitado-title">Diferentes productos tonos de blush</h2>
+        <p class="price">$550 MXN</p>
+        <p>Unos tonos irresistibles </p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Tarjeta de agradecimiento</li>
+          <li>Selección de producto de maquillaje</li>
+          <li>Regalo travel size</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir diferentes tonos de blush. ¿Me ayudan a escoger?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+<!--SERVICIO 5-->
+  <div id="modal-cosmetiquera" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-cosmetiquera-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/producto2.jpeg" alt="Paquete de diferentes productos.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-cosmetiquera')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Ilimitado-title">Cosmetiquera de diferentes productos</h2>
+        <p class="price">$1500 MXN</p>
+        <p>Una cosmetiquera diseñado para tener todo lo necesario para ser hermosa </p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Tarjeta de autenticidad</li>
+          <li>Selección de productonde maquillaje aleatorios</li>
+          <li>Mix de productos</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir el paquete de cosmetiquera. ¿Me ayudan a personalizarla?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!--MODAL SERVICIO 6-->
+  <div id="modal-Gloss" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Gloss-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/producto5.jpeg" alt="Paquete de diferentes productos.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Gloss')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Ilimitado-title">Gloss de impacto</h2>
+        <p class="price">$760 MXN</p>
+        <p>Un pedido diseñado para tener todo lo necesario para ser hermosa </p>
+        <h3>Personalízalo con:</h3>
+        <ul>
+          <li>Tarjeta de autenticidad</li>
+          <li>Selección de maquillaje</li>
+          <li>Mix de productos</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir el gloss. ¿Me ayudan a personalizarla?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
   
 
 <script src="js/script.js"></script>
